@@ -33,8 +33,8 @@ a footer that says what cancelling the ticked ones would save; you cancel them
 yourself and say so, because the app never cancels anything.
 
 None of those screens is in the source. An agent composes each one at runtime
-from a catalog of components and sends it as [A2UI](https://a2ui.org), with
-[genui](https://pub.dev/packages/genui) rendering them and
+from a catalog of components and sends it as [A2UI](https://a2ui.org) v0.9,
+with [genui](https://pub.dev/packages/genui) rendering them and
 [genui_gen](https://pub.dev/packages/genui_gen) deriving the catalog from the
 widgets' own constructors.
 
